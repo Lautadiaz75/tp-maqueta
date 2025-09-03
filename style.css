@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    padding:  0.5px;
+    background-color: black;
+}
+nav{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+    display: inline-block;
+    list-style: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 20px;
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+p{
+    color: black;
+}
+.hero{
+    text-align: center;
+    padding: 30px;
+    background-color: #ffffff;
+}
+.hero img{
+    margin: 15px;
+}
+
+.marcas{
+    display: flex;
+    justify-content: center;
+}
+.marca_xerjoff {
+    text-align: center;
+    background-color: black;
+}
+.marca_xerjoff img {
+    display: inline-block;
+    margin: 10px;
+    width: 250px;
+}
+.marca_xerjoff h1 img{
+    width: 400px;
+}
+.marca_nishane {
+    text-align: center;
+}
+.marca_nishane img {
+    display: inline-block;
+    margin: 20px;
+    margin-bottom: 30px;
+    width: 260px;
+}
+.marca_nishane h1 img{
+    width: 400px;
+}
+.marca_initio {
+    text-align: center;
+    background-color: black;
+}
+.marca_initio img {
+    display: inline-block;
+    margin: 0px;
+    width: 300px;
+}
+.marca_initio h1 img{
+    width: 350px;
+    margin: 20px;
+}
+.marca_clive {
+    text-align: center;
+}
+.marca_clive img {
+    display: inline-block;
+    margin: 10px;
+    width: 275px;
+}
+.marca_clive h1 img{
+    width: 400px;
+}
+.marca_bond {
+    text-align: center;
+    background-color: black;
+}
+.marca_bond img {
+    display: inline-block;
+    margin: 0px;
+    width: 300px;
+}
+.marca_bond h1 img{
+    width: 350px;
+    margin: 20px;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        margin-left: 160px;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 160px;
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background-color: black;
+    }
+    .logo {
+        margin: 20px auto;
+    }
+    nav {
+        width: 100%;
+        text-align: left;
+    }
+    nav ul {
+        display: block;
+        width: 100%;
+        padding: 0;
+    }
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+        width: 100%;
+        font-size: 20px;
+        background: none;
+        border-radius: 0;
+        padding: 15px 20px;
+    }
+    nav ul li a {
+        color: white;
+        width: 100%;
+        display: block;
+    }
+
+}
